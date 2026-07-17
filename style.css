@@ -1,0 +1,398 @@
+/* Base Resets */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #242a45;
+  overflow-x: hidden;
+}
+
+.container {
+  width: 85%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+
+.clearfix::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.float-left {
+  float: left;
+}
+
+.float-right {
+  float: right;
+}
+
+/* Buttons */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 5px;
+  text-decoration: none;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.btn-blue {
+  background-color: #5368df;
+  color: white;
+}
+
+.btn-white {
+  background-color: #f7f7f7;
+  color: #555;
+  margin-left: 15px;
+}
+
+.btn-block {
+  display: block;
+  text-align: center;
+}
+
+/* Navbar */
+.navbar {
+  padding: 30px 0;
+}
+
+.logo {
+  float: left;
+  line-height: 40px;
+}
+
+.logo a {
+  text-decoration: none;
+  color: #242a45;
+  font-size: 20px;
+  letter-spacing: 1px;
+}
+
+.nav-links {
+  float: right;
+}
+
+.nav-links ul {
+  list-style: none;
+}
+
+.nav-links ul li {
+  float: left;
+  margin-left: 35px;
+  line-height: 40px;
+}
+
+.nav-links ul li a {
+  text-decoration: none;
+  color: #242a45;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.btn-login {
+  background-color: #fa5757;
+  color: white !important;
+  padding: 10px 30px;
+  border-radius: 5px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Hero Section */
+.hero {
+  padding: 60px 0 100px 0;
+  position: relative;
+}
+
+.hero-text {
+  float: left;
+  width: 48%;
+  padding-top: 40px;
+}
+
+.hero-text h1 {
+  font-size: 44px;
+  line-height: 52px;
+  margin-bottom: 25px;
+}
+
+.hero-text p {
+  color: #9194a1;
+  line-height: 28px;
+  margin-bottom: 30px;
+  font-size: 16px;
+}
+
+.hero-image {
+  float: right;
+  width: 48%;
+  position: relative;
+}
+
+.hero-image img {
+  width: 100%;
+  height: auto;
+  z-index: 2;
+  position: relative;
+}
+
+/* Features Intro */
+.features-intro {
+  text-align: center;
+  max-width: 540px;
+  margin: 60px auto;
+}
+
+.features-intro h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.features-intro p {
+  color: #9194a1;
+  line-height: 26px;
+}
+
+/* Feature Rows */
+.feature-row {
+  padding: 60px 0;
+  margin-bottom: 40px;
+}
+
+.feature-image {
+  width: 48%;
+}
+
+.feature-image img {
+  width: 100%;
+  height: auto;
+}
+
+.feature-text {
+  width: 45%;
+  padding-top: 60px;
+}
+
+.feature-text h3 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.feature-text p {
+  color: #9194a1;
+  line-height: 28px;
+  margin-bottom: 30px;
+}
+
+/* Download Extensions Layout */
+.download-intro {
+  text-align: center;
+  max-width: 540px;
+  margin: 60px auto 40px auto;
+}
+
+.download-intro h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.download-intro p {
+  color: #9194a1;
+  line-height: 26px;
+}
+
+.cards-container {
+  margin-bottom: 100px;
+}
+
+.card {
+  float: left;
+  width: 31%;
+  margin-right: 3.5%;
+  background: white;
+  border-radius: 10px;
+  padding: 40px 20px 25px 20px;
+  text-align: center;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+}
+
+.card:last-child {
+  margin-right: 0;
+}
+
+.card-firefox 
+{ margin-top: 40px; }
+.card-opera 
+{ 
+    margin-top: 80px;
+    
+}
+
+.card img {
+  margin-bottom: 30px;
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #9194a1;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.card hr {
+  border: none;
+  border-top: 4px dotted #f0f0f0;
+  margin-bottom: 20px;
+}
+.faq-section {
+  max-width: 540px;
+  margin: 0 auto 120px auto;
+  text-align: center;
+}
+
+.faq-section h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.faq-subtitle {
+  color: #9194a1;
+  line-height: 26px;
+  margin-bottom: 40px;
+}
+
+.faq-accordion {
+  text-align: left;
+  margin-bottom: 40px;
+}
+
+.faq-item {
+  padding: 20px 0;
+  border-top: 1px solid #ebebeb;
+  font-size: 16px;
+  color: #242a45;
+  cursor: pointer;
+  position: relative;
+}
+
+.faq-item:last-child {
+  border-bottom: 1px solid #ebebeb;
+}
+
+.faq-item .arrow {
+  float: right;
+  color: #5368df;
+  font-weight: bold;
+}
+
+.faq-btn-wrap {
+  text-align: center;
+}
+
+/* Newsletter Section */
+.newsletter {
+  background-color: #5368df;
+  color: white;
+  padding: 70px 0;
+  text-align: center;
+}
+
+.newsletter-content {
+  max-width: 450px;
+  margin: 0 auto;
+}
+
+.newsletter .stats {
+  font-size: 13px;
+  letter-spacing: 4px;
+  margin-bottom: 30px;
+}
+
+.newsletter h2 {
+  font-size: 30px;
+  line-height: 40px;
+  margin-bottom: 30px;
+}
+
+.newsletter-form input[type="email"] {
+  float: left;
+  width: 68%;
+  padding: 15px;
+  border: none;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+.newsletter-form .btn-submit {
+  float: right;
+  width: 28%;
+  background-color: #fa5757;
+  color: white;
+  border: none;
+  padding: 15px 0;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Footer layout */
+.footer {
+  background-color: #161a33;
+  padding: 30px 0;
+}
+
+.footer-left {
+  float: left;
+}
+
+.footer-logo {
+  float: left;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  letter-spacing: 1px;
+  line-height: 30px;
+  margin-right: 60px;
+}
+
+.footer-links {
+  float: left;
+  list-style: none;
+}
+
+.footer-links li {
+  float: left;
+  margin-right: 40px;
+  line-height: 30px;
+}
+
+.footer-links li a {
+  color: #cbd0e6;
+  text-decoration: none;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.footer-right {
+  float: right;
+  line-height: 30px;
+}
+
+.footer-right .social-icon {
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  margin-left: 24px;
+}
